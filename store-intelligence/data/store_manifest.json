@@ -1,0 +1,120 @@
+{
+  "store_id": "ST1008",
+  "store_name": "Brigade Road",
+  "city": "Bangalore",
+  "pos_store_id": "ST1008",
+  "events_store_ids": ["ST1008", "ST1076", "store_1076"],
+  "layout": {
+    "primary": "store 2 - layout.png",
+    "alternate": "Store 1 - layout.png",
+    "description": "F.O.H retail floor with wall units, gondolas, makeup stations, cash counter; B.O.H storage"
+  },
+  "data_sources": {
+    "events_jsonl": "../data-provided/sample_eventsbe42122 (1).jsonl",
+    "pos_csv": "../data-provided/POS - sample transactionsb1e826f.csv"
+  },
+  "clips_dir": "../clips",
+  "cameras": [
+    {
+      "camera_id": "CAM_3",
+      "label": "Entry — Main (CAM 3)",
+      "type": "ENTRY",
+      "clip": "CAM 3 - entry.mp4",
+      "fallback_clips": [],
+      "zones": ["ENTRANCE"],
+      "provider_camera": "cam1",
+      "entry_primary": true
+    },
+    {
+      "camera_id": "CAM_ENTRY_1",
+      "label": "Entry — Angle 1",
+      "type": "ENTRY",
+      "clip": "entry 1.mp4",
+      "fallback_clips": [],
+      "zones": ["ENTRANCE"],
+      "provider_camera": "cam1_alt1"
+    },
+    {
+      "camera_id": "CAM_ENTRY_2",
+      "label": "Entry — Angle 2",
+      "type": "ENTRY",
+      "clip": "entry 2.mp4",
+      "fallback_clips": [],
+      "zones": ["ENTRANCE"],
+      "provider_camera": "cam1_alt2"
+    },
+    {
+      "camera_id": "CAM_1",
+      "label": "Zone — Shelf A",
+      "type": "FLOOR",
+      "clip": "CAM 1 - zone.mp4",
+      "fallback_clips": ["zone.mp4"],
+      "zones": ["Left Shelf"],
+      "provider_camera": "CAM2"
+    },
+    {
+      "camera_id": "CAM_2",
+      "label": "Zone — Center Display",
+      "type": "FLOOR",
+      "clip": "CAM 2 - zone.mp4",
+      "fallback_clips": ["zone.mp4"],
+      "zones": ["Center Display"],
+      "provider_camera": "CAM3"
+    },
+    {
+      "camera_id": "CAM_4",
+      "label": "Zone — Lipstick Aisle",
+      "type": "FLOOR",
+      "clip": "zone.mp4",
+      "fallback_clips": [],
+      "zones": ["Lipstick Aisle"],
+      "provider_camera": "CAM4"
+    },
+    {
+      "camera_id": "CAM_5",
+      "label": "Billing",
+      "type": "BILLING",
+      "clip": "CAM 5 - billing.mp4",
+      "fallback_clips": ["billing_area.mp4"],
+      "zones": ["Billing Counter Queue"],
+      "provider_camera": "PURPLLE_MUM_1076_CAM6"
+    }
+  ],
+  "provider_zones": [
+    {
+      "zone_id": "PURPLLE_MUM_1076_Z01",
+      "label": "Left Shelf",
+      "zone_type": "SHELF",
+      "color": "#22c55e",
+      "hotspot": { "x": 0.52, "y": 0.40 }
+    },
+    {
+      "zone_id": "PURPLLE_MUM_1076_Z02",
+      "label": "Center Display",
+      "zone_type": "DISPLAY",
+      "color": "#9b59c4",
+      "hotspot": { "x": 0.34, "y": 0.59 }
+    },
+    {
+      "zone_id": "PURPLLE_MUM_1076_Z03",
+      "label": "Lipstick Aisle",
+      "zone_type": "SHELF",
+      "color": "#e84393",
+      "hotspot": { "x": 0.65, "y": 0.33 }
+    },
+    {
+      "zone_id": "PURPLLE_MUM_1076_Z_BILLING_01",
+      "label": "Billing Counter Queue",
+      "zone_type": "BILLING",
+      "color": "#3b82f6",
+      "hotspot": { "x": 0.75, "y": 0.31 }
+    }
+  ],
+  "brigade_zones": {
+    "ENTRANCE": { "label": "Entrance", "color": "#94a3b8" },
+    "SKINCARE": { "label": "Skincare / K-Beauty", "color": "#22c55e" },
+    "MAKEUP": { "label": "Makeup Wall", "color": "#f97316" },
+    "HAIRCARE": { "label": "Haircare", "color": "#eab308" },
+    "BILLING": { "label": "Cash Counter", "color": "#3b82f6" }
+  }
+}

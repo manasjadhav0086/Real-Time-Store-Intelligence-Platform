@@ -1,0 +1,30 @@
+# Secrets
+.env
+**/.env
+web/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend build
+**/node_modules/
+**/dist/
+**/.vite/
+*.tsbuildinfo
+
+# Local DB / models
+*.db
+models/*.onnx
+
+# CCTV clips — too large for GitHub (>100MB per file). Copy from local or shared drive.
+clips/*.mp4
+
+# Backup of nested repo (if present)
+store-intelligence/.git.bak/

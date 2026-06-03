@@ -1,0 +1,34 @@
+{
+  "ST1008": {
+    "ENTRANCE": {
+      "label": "Entrance",
+      "brands": [],
+      "polygon": [[0.0, 0.35], [0.12, 0.35], [0.12, 0.65], [0.0, 0.65]]
+    },
+    "SKINCARE": {
+      "label": "Skincare / K-Beauty",
+      "brands": ["EB", "TFS", "GV", "DermDoc", "Minimalist", "Aqualogica", "Pilgrim", "D&K"],
+      "polygon": [[0.12, 0.0], [0.88, 0.0], [0.88, 0.28], [0.12, 0.28]]
+    },
+    "MAKEUP": {
+      "label": "Makeup",
+      "brands": ["Maybelline", "Faces", "Lakme", "Swiss+Renee", "Mars+Nybae", "Alps Goodness"],
+      "polygon": [[0.12, 0.72], [0.88, 0.72], [0.88, 1.0], [0.12, 1.0]]
+    },
+    "HAIRCARE": {
+      "label": "Haircare",
+      "brands": ["Lo'real", "Streax"],
+      "polygon": [[0.72, 0.72], [0.88, 0.72], [0.88, 1.0], [0.72, 1.0]]
+    },
+    "BILLING": {
+      "label": "Billing / Cash Counter",
+      "brands": [],
+      "polygon": [[0.82, 0.25], [1.0, 0.25], [1.0, 0.75], [0.82, 0.75]]
+    },
+    "BACK_OFFICE": {
+      "label": "Back Office / Storage",
+      "brands": [],
+      "polygon": [[0.0, 0.0], [1.0, 0.0], [1.0, 1.0], [0.0, 1.0]]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+/* Purplle Store Intelligence — design tokens */
+:root {
+  --font: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --sidebar-w: 248px;
+  --header-h: 64px;
+
+  --purple-950: #1a0f24;
+  --purple-900: #2d1b3d;
+  --purple-800: #3d2554;
+  --purple-700: #662d91;
+  --purple-600: #7b3aad;
+  --purple-500: #9b59c4;
+  --purple-400: #b794d4;
+  --purple-100: #f3ebf9;
+  --purple-50: #faf7fc;
+
+  --pink: #e84393;
+  --green: #0d9f6e;
+  --green-soft: rgba(13, 159, 110, 0.12);
+  --orange: #e67e22;
+  --orange-soft: rgba(230, 126, 34, 0.12);
+  --red: #d64545;
+  --red-soft: rgba(214, 69, 69, 0.1);
+  --blue: #3b82f6;
+
+  --bg: #f4f1f8;
+  --bg-elevated: #ffffff;
+  --sidebar-bg: linear-gradient(180deg, var(--purple-950) 0%, var(--purple-900) 100%);
+  --text: #1c1526;
+  --text-secondary: #5c5470;
+  --text-muted: #8a8399;
+  --text-on-dark: #f5f0fa;
+  --text-on-dark-muted: #b8a8c8;
+  --border: #e8e2ef;
+  --border-strong: #d4c9e0;
+
+  --shadow-sm: 0 1px 2px rgba(28, 21, 38, 0.05);
+  --shadow: 0 4px 20px rgba(102, 45, 145, 0.08);
+  --shadow-lg: 0 12px 40px rgba(102, 45, 145, 0.12);
+
+  --radius: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --transition: 0.2s ease;
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "store_id": "ST1008",
+    "store_name": "Brigade Road",
+    "camera_id": "CAM_3",
+    "camera_type": "ENTRY",
+    "description": "Entrance glass door — entry/exit detection"
+  },
+  {
+    "store_id": "ST1008",
+    "store_name": "Brigade Road",
+    "camera_id": "CAM_1",
+    "camera_type": "FLOOR",
+    "description": "Skincare wall — TFS, GV, DermDoc, Minimalist"
+  },
+  {
+    "store_id": "ST1008",
+    "store_name": "Brigade Road",
+    "camera_id": "CAM_2",
+    "camera_type": "FLOOR",
+    "description": "Makeup wall — Maybelline, Faces, Lakme, Swiss"
+  },
+  {
+    "store_id": "ST1008",
+    "store_name": "Brigade Road",
+    "camera_id": "CAM_5",
+    "camera_type": "BILLING",
+    "description": "Cash counter — queue depth"
+  },
+  {
+    "store_id": "ST1008",
+    "store_name": "Brigade Road",
+    "camera_id": "CAM_4",
+    "camera_type": "STAFF",
+    "description": "Back office — staff area"
+  }
+]

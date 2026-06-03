@@ -1,0 +1,20 @@
+"""Shared constants and event types."""
+
+from enum import Enum
+
+
+class EventType(str, Enum):
+    ENTRY = "ENTRY"
+    EXIT = "EXIT"
+    REENTRY = "REENTRY"
+    ZONE_ENTER = "ZONE_ENTER"
+    ZONE_EXIT = "ZONE_EXIT"
+    ZONE_DWELL = "ZONE_DWELL"
+    BILLING_QUEUE_JOIN = "BILLING_QUEUE_JOIN"
+    BILLING_QUEUE_LEAVE = "BILLING_QUEUE_LEAVE"
+    STAFF_FLAG = "STAFF_FLAG"
+
+
+STAFF_MIN_VISITS = 5
+STAFF_MIN_ZONES = 4
+STAFF_MIN_DURATION_SECONDS = 3600
